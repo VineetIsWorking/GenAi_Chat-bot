@@ -1,0 +1,14 @@
+# Environments
+.env
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Vector Database (Do not commit the heavy database files)
+chroma_db/
+
+# Data (Optional: ignore raw data if it's sensitive)
+# data/
